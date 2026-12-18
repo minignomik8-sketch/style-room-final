@@ -190,7 +190,25 @@ footer {
         padding: 20px;
     }
 }
+
+.catalog-page {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.catalog-grid {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
 .item-card {
+    background-color: white;
+    padding: 15px;
+    width: 270px;
+    box-sizing: border-box;
     text-align: center;
 }
 
